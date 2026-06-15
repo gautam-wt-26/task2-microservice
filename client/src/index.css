@@ -1,0 +1,115 @@
+:root {
+  --text: #4b5563;
+  --text-h: #0f172a;
+  --bg: #f3f4f6;
+  --border: #d8dbe2;
+  --code-bg: #ece8ff;
+  --accent: #4338ca;
+  --accent-bg: rgba(67, 56, 202, 0.1);
+  --accent-border: rgba(67, 56, 202, 0.35);
+  --social-bg: rgba(236, 238, 247, 0.65);
+  --shadow:
+    rgba(15, 23, 42, 0.08) 0 16px 40px -20px, rgba(15, 23, 42, 0.12) 0 6px 18px -10px;
+
+  --sans: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  --heading: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  --mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #cbd5e1;
+    --text-h: #f8fafc;
+    --bg: #0f172a;
+    --border: #243045;
+    --code-bg: #1e293b;
+    --accent: #818cf8;
+    --accent-bg: rgba(129, 140, 248, 0.16);
+    --accent-border: rgba(129, 140, 248, 0.4);
+    --social-bg: rgba(30, 41, 59, 0.65);
+    --shadow:
+      rgba(0, 0, 0, 0.35) 0 16px 40px -20px, rgba(0, 0, 0, 0.28) 0 6px 18px -10px;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(67, 56, 202, 0.12), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(14, 165, 233, 0.1), transparent 24%),
+    var(--bg);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1 {
+  font-family: var(--heading);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 1;
+  letter-spacing: -0.06em;
+  margin: 0;
+  color: var(--text-h);
+}
+
+h2 {
+  font-family: var(--heading);
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  margin: 0;
+  color: var(--text-h);
+}
+
+h3 {
+  font-family: var(--heading);
+  font-weight: 700;
+  color: var(--text-h);
+}
+
+p {
+  margin: 0;
+}
+
+code,
+.primary-button {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
